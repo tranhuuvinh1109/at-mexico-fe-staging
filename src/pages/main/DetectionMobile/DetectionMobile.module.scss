@@ -1,0 +1,160 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 500;
+    color: var(--primary-color);
+    margin-bottom: 4rem;
+    text-align: center;
+}
+
+.content {
+    font-weight: 500;
+}
+
+.filter {
+    margin: 1rem 0 2rem;
+}
+
+.filter-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    margin-right: 2rem;
+}
+
+.filter-content {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 2rem;
+}
+
+.filter-wrapper {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.filter-btn {
+    background-color: transparent;
+    padding: 0 1rem;
+}
+
+.filter-icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+}
+
+.search {
+    position: relative;
+}
+
+.search-input {
+    border-radius: 0.8rem;
+    border: 0.2rem solid var(--primary-color);
+    padding: 1.2rem 3rem;
+    color: var(--text-color);
+    width: 10rem;
+    font-size: 1.4rem;
+}
+
+.search-input:focus {
+    background-color: #cfe7e5;
+}
+
+.search-icon {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0 1rem;
+    font-size: 2rem;
+}
+
+.apply-btn {
+    background-color: var(--primary-color);
+    padding: 1rem 3rem;
+    color: #fff;
+    border-radius: 0.4rem;
+    font-size: 1.6rem;
+    cursor: pointer;
+    font-size: 1.4rem;
+}
+
+
+.list-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.list-item {
+    display: flex;
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.list-content-img {
+    width: 10rem;
+    height: 10rem;
+    object-fit: contain;
+}
+
+.list-item-body {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+    margin-left: 1rem;
+}
+
+.list-item-title {
+    font-size: 1.6rem;
+}
+
+.list-item-content {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.list-item-footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.4rem;
+}
+
+.violation-label {
+    font-weight: 600;
+    color: #000;
+    margin-right: 0.6rem;
+}
+
+.violation {
+    color: #D80027;
+}
+
+.unviolation {
+    color: #5DA364;
+}
+
+.list-item-footer-title {
+    font-weight: 600;
+}
+
+.list-item-footer-display {
+    color: var(--headline-color);
+    display: flex;
+    font-size: 1.4rem;
+}
+
+.list-item-icon {
+    font-size: 2rem;
+}
+
+
+.violation-detect {
+    display: flex;
+    justify-content: space-between;
+}

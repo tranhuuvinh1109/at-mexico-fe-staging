@@ -1,0 +1,234 @@
+:root {
+    --headline-color: #2F82CE;
+    --primary-color: #1f497d;
+    --button-link-color: #C268FC;
+    --background-color: #FEFEFE;
+    --text-color: #000;
+    --background-button-color: #dabd65;
+
+    --font-family: "Inter", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: var(--font-family);
+    font-size: 1.6rem;
+    line-height: 1.5;
+    text-rendering: optimizeSpeed;
+    overflow-y: overlay;
+    background-color: var(--background-color);
+}
+
+body.modal-open {
+    overflow: hidden;
+    padding-right: 8px;
+}
+
+// Scrollbar CSS
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    border-radius: 8px;
+    background: #adddef;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3e6794;
+    border-radius: 8px;
+
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #285381;
+    border-radius: 8px;
+
+}
+
+table {
+    border-spacing: 0;
+}
+
+
+td {
+    border: 1px solid #eee;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 136.5%;
+    color: var(--text-color);
+}
+
+
+button,
+input,
+[tabindex] {
+    outline: none;
+    border: none;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+textarea {
+    resize: none;
+    outline: none;
+    border: none;
+}
+
+.react-datepicker {
+    display: flex !important;
+}
+
+.react-datepicker__input-container {
+    border: 0.2rem solid var(--primary-color);
+    border-radius: 0.8rem !important;
+    font-size: 1.6rem;
+    font-weight: 500 !important;
+    width: 30rem !important;
+    cursor: pointer;
+    text-align: center;
+}
+
+.react-datepicker__input-container .react-datepicker__calendar-icon {
+    top: 50%;
+    transform: translateY(-50%);
+    padding-left: 1rem !important;
+}
+
+.react-datepicker__input-container>input {
+    width: 100%;
+    height: 100%;
+    padding: 1.25rem 3rem !important;
+    border-radius: 0.8rem;
+
+}
+
+.react-datepicker-popper {
+    z-index: 10000 !important;
+}
+
+.react-datepicker {
+    font-size: 1.2rem !important;
+}
+
+.react-datepicker__day,
+.react-datepicker__day-name {
+    width: 4rem !important;
+    line-height: 3rem !important;
+}
+
+.react-datepicker__day-names {
+    font-weight: 600 !important;
+}
+
+.react-datepicker__month-container {
+    width: 32rem;
+}
+
+.react-datepicker__current-month {
+    font-size: 1.4rem !important;
+    margin: 1rem 0 !important;
+}
+
+.react-datepicker__header {
+    background-color: transparent !important;
+    border-bottom: none !important;
+}
+
+.react-datepicker__day--selected {
+    background-color: var(--primary-color) !important;
+    color: #fff;
+}
+
+.react-datepicker__day--in-selecting-range.react-datepicker__day--selecting-range-start,
+.react-datepicker__day--range-end.react-datepicker__day--in-range,
+.react-datepicker__day--range-start.react-datepicker__day--in-range {
+    background-color: var(--primary-color) !important;
+    color: #fff !important;
+}
+
+.react-datepicker__day--in-selecting-range,
+.react-datepicker__day--in-range {
+    background-color: #eeeeee !important;
+    color: var(--primary-color) !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+    background-color: transparent !important;
+}
+
+.react-datepicker__input-container>input {
+    cursor: pointer;
+}
+
+.react-datepicker__navigation {
+    margin-top: 1rem;
+}
+
+select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+}
+
+.highlight-search {
+    background-color: rgba(255, 235, 59, 0.6);
+    transition: background-color 0.5s ease-out;
+}
+
+// Fonts Embedded
+@font-face {
+    font-family: Inter;
+    src: url('/assets/fonts/Inter-Light.ttf');
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url('/assets/fonts/Inter-Regular.ttf');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url('/assets/fonts/Inter-Medium.ttf');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url('/assets/fonts/Inter-SemiBold.ttf');
+    font-weight: 600;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url('/assets/fonts/Inter-Bold.ttf');
+    font-weight: 700;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url('/assets/fonts/Inter-ExtraBold.ttf');
+    font-weight: 800;
+}
+
+@media screen and (max-width: 960px) {
+    .react-datepicker__input-container {
+        width: 26rem !important;
+    }
+}

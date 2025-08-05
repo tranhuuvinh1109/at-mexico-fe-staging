@@ -1,0 +1,13 @@
+.wrapper {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    height: 100vh;
+    background: url("../../assets/images/bg-auth.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.login-form {
+    padding: 10%;
+}

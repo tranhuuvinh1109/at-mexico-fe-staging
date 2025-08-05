@@ -1,0 +1,258 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+.title {
+    font-size: 3.6rem;
+    color: var(--primary-color);
+    font-weight: 700;
+    padding: 4rem 0;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.content {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20rem 5rem;
+
+}
+
+.content-left {
+    display: flex;
+    flex-direction: column;
+    margin-right: 10%;
+    margin-top: 2.8rem;
+    flex: 1;
+}
+
+.content-left-title {
+    color: #977c2e;
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.content-left-line {
+    width: 100%;
+    border-bottom: 1px solid #977c2e;
+}
+
+.content-left-text-header {
+    padding: 3rem 0 2rem;
+    font-weight: 600;
+    text-align: justify;
+}
+
+.content-left-text-body {
+    text-align: justify;
+
+}
+
+.content-left-img-container {
+    height: 20rem;
+    text-align: center;
+}
+
+.content-left-img {
+    height: 100%;
+}
+
+.content-right {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    flex: 1;
+}
+
+.content-right-img-container {
+    width: 50rem;
+}
+
+.content-right-img {
+    width: 100%;
+}
+
+.content-right-item {
+    display: flex;
+    flex-direction: column;
+    padding: 3rem 0;
+}
+
+.content-right-title {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.content-right-icon {
+    color: #dabd65;
+    font-size: 2.4rem;
+    margin-right: 2rem;
+
+}
+
+.content-right-line {
+    border-bottom: 4px solid #dabd65;
+}
+
+.content-right-subtext {
+    font-size: small;
+    color: #A0A0A0;
+    margin: 1rem 0;
+    font-style: italic;
+
+    ol {
+        margin-left: 2rem;
+    }
+
+    a {
+        color: #A0A0A0;
+    }
+
+    a:hover {
+        color: #215cff;
+    }
+
+}
+
+.content-bg {
+    padding: 10rem 20rem;
+    background-color: #d7f2ff;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-bg-btns {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 4rem;
+    position: relative;
+}
+
+.conten-bg-btn {
+    width: 30rem;
+    background-color: #fff;
+    border-radius: 0.8rem;
+    padding: 1.8rem 0;
+    color: var(--primary-color);
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-right: 5rem;
+}
+
+.conten-bg-special-btn {
+    width: 18rem;
+    background-color: #fff;
+    padding: 0.8rem 0;
+    border-radius: 0.8rem;
+    color: var(--primary-color);
+    font-size: 1.6rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.active {
+    background-color: var(--primary-color);
+    color: #fff;
+}
+
+.content-bg-line {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    width: 60%;
+    transform: translateX(-50%);
+    border-bottom: 4px solid #dabd65;
+
+}
+
+.content-bg-title {
+    padding: 4rem 0;
+    color: #977c2e;
+    font-weight: 700;
+    text-align: center;
+}
+
+.content-bg-title-special {
+    color: var(--primary-color);
+}
+
+.content-bg-list {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 4rem;
+}
+
+.content-bg-list-item {
+    width: 40rem;
+}
+
+.content-bg-list-item:nth-child(1) {
+    margin-right: 5%;
+}
+
+.content-bg-text {
+    margin: auto;
+    width: 78%;
+}
+
+.content-footer {
+    padding: 10rem;
+    background-color: #977c2e;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-footer-title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    padding-bottom: 6rem;
+}
+
+.content-footer-title-special {
+    color: var(--primary-color);
+}
+
+.space {
+    height: 2.5rem;
+    background-color: #fff;
+}
+
+@media screen and (max-width: 960px) {
+    .content {
+        flex-direction: column;
+        padding: 0 2rem;
+    }
+
+    .content-left {
+        margin: 0;
+    }
+
+    .content-right {
+        align-items: center;
+    }
+
+    .content-right-img-container {
+        width: 35rem;
+    }
+
+    .content-bg {
+        padding: 4rem 2rem;
+    }
+
+    .content-bg-list-item {
+        width: 45%;
+    }
+
+    .content-footer {
+        padding: 4rem 2rem;
+    }
+}

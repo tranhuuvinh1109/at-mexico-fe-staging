@@ -1,0 +1,77 @@
+.custom-select-wrapper {
+    position: relative;
+    margin-right: 0.4rem;
+}
+
+.custom-select-trigger {
+    padding: 0.4rem 1rem;
+    border-radius: 0.4rem;
+    min-width: 12rem;
+    font-size: 1.4rem;
+    cursor: pointer;
+    background-color: var(--primary-color);
+}
+
+.violation {
+    background-color: #FFD2DA;
+    color: #D80027;
+}
+
+.unviolation {
+    background-color: #E2F2E3;
+    color: #5DA364;
+}
+
+.doubting {
+    background-color: #FFF9E3;
+    color: #E5C453;
+}
+
+.down-btn {
+    padding: 0.1rem;
+    background-color: #fff;
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+}
+
+.down-icon {
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.custom-options {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    right: 0;
+    border: 0.2rem solid #ccc;
+    font-size: 1.4rem;
+    border-radius: 0.8rem;
+    background-color: #b3b3b3;
+    z-index: 10;
+}
+
+.custom-option {
+    padding: 0.4rem 1rem;
+    font-size: 1.4rem;
+    color: #333;
+    cursor: pointer;
+}
+
+.custom-option:first-child {
+    border-top-right-radius: 0.8rem;
+    border-top-left-radius: 0.8rem;
+}
+
+.custom-option:last-child {
+    border-bottom-left-radius: 0.8rem;
+    border-bottom-right-radius: 0.8rem;
+}
+
+.custom-option:hover {
+    background-color: #f0f0f0;
+}

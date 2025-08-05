@@ -1,0 +1,83 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgba(215,219,209, 0.8);
+    padding: 4rem;
+    border-radius: 1rem;
+}
+
+.title {
+    color: var(--primary-color);
+    font-size: 3.2rem;
+    font-weight: 700;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+}
+
+.wrapper-input {
+    width: 50rem;
+}
+
+.wr-input {
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+.title-input {
+    color: var(--primary-color);
+    font-weight: 600;
+    margin-bottom: 0.6rem;
+}
+
+.desc {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 1.6rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.remember-pw {
+    display: flex;
+    align-items: center;
+    margin-right: 6rem;
+    color: var(--primary-color);
+}
+
+.link-item {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+.submit-btn {
+    background-color: var(--headline-color);
+    color: #fff;
+    padding: 1rem 8rem;
+    font-size: 2.4rem;
+    font-weight: 700;
+    border-radius: 0.8rem;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.submit-icon {
+    font-size: 2rem;
+    margin-right: 0.6rem;
+}
+
+.remember-input {
+    margin-right: 0.8rem;
+}
+
+@media screen and (max-width: 960px) { 
+    .wrapper-input {
+        width: 100%;
+    }
+
+    .desc {
+        flex-direction: column;
+    }
+}

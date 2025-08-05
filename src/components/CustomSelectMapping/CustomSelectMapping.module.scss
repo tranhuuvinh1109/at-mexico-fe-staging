@@ -1,0 +1,103 @@
+.custom-select-wrapper {
+    position: relative;
+    margin-right: 0.4rem;
+}
+
+.custom-select-trigger {
+    padding: 0.4rem 1rem;
+    border-radius: 0.4rem;
+    min-width: 12rem;
+    width: 167.29px;
+    font-size: 1.4rem;
+    cursor: pointer;
+    background-color: var(--primary-color);
+}
+
+.submit {
+    background-color: #ffcc99;
+    border: 2px solid #ff9933;
+}
+
+.not-fault {
+    background-color: #e8e8e8;
+    border: 2px solid #8e8e8e;
+}
+
+.send-email {
+    background-color: #ffdddd;
+    border: 2px solid #ff6161;
+}
+
+.success {
+    background-color: #d4e6f4;
+    border: 2px solid #137ac4;
+}
+
+.down-btn {
+    padding: 0.1rem;
+    background-color: #fff;
+    position: absolute;
+    right: 0.6rem;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+}
+
+.down-icon {
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.custom-options {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    right: 0;
+    border: 0.2rem solid #ccc;
+    font-size: 1.4rem;
+    border-radius: 0.8rem;
+    background-color: #b3b3b3;
+    z-index: 10;
+}
+
+.custom-option {
+    padding: 0.4rem 1rem;
+    font-size: 1.4rem;
+    color: #333;
+    cursor: pointer;
+}
+
+.custom-option:first-child {
+    border-top-right-radius: 0.8rem;
+    border-top-left-radius: 0.8rem;
+}
+
+.custom-option:last-child {
+    border-bottom-left-radius: 0.8rem;
+    border-bottom-right-radius: 0.8rem;
+}
+
+.custom-option:hover {
+    background-color: #f0f0f0;
+}
+
+.submit-hover {
+    background-color: #ffcc99;
+    color:  #ff9933;
+}
+
+.not-fault-hover {
+    background-color: #e8e8e8;
+    color:  #8e8e8e;
+}
+
+.send-email-hover {
+    background-color: #ffdddd;
+    color:  #ff6161;
+}
+
+.success-hover {
+    background-color: #d4e6f4;
+    color:  #137ac4;
+}

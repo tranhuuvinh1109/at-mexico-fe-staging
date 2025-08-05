@@ -1,0 +1,49 @@
+.wrapper {
+    position: relative;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    height: 10rem;
+}
+
+.slider-image {
+    height: 100%;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.swiper-button-prev,
+.swiper-button-next {
+    position: absolute;
+    top: 50%;
+    margin-top: -15px;
+    z-index: 10;
+    cursor: pointer;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.swiper-button-prev {
+    left: -40px;
+}
+
+.swiper-button-next {
+    right: -40px;
+}
+
+@media only screen and (max-width: 1024px) {
+    .swiper-button-prev {
+        left: -25px;
+    } 
+
+    .swiper-button-next {
+        right: -25px;
+    }
+}

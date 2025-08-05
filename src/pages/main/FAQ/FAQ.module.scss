@@ -1,0 +1,128 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 5rem 10rem;
+    background-color: #d7f2ff;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    padding-bottom: 2rem;
+}
+
+.item {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.item-btn {
+    display: flex;
+    align-items: flex-start;
+    font-size: 1.8rem;
+    color: var(--primary-color);
+    font-weight: 600;
+    line-height: 4rem;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.content-item-icon {
+    display: flex;
+    margin: 0.6rem 1rem 0 0;
+    font-size: 3rem;
+}
+
+.content-item-title {
+    width: 90%;
+}
+
+.dropdown-icon {
+    margin-top: 1rem;
+    margin-left: 2rem;
+}
+
+.item-content-wrapper {
+    padding: 1rem 6rem 2rem;
+    color: var(--primary-color);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    animation: fadeInUp 0.5s ease-in-out;
+    animation-fill-mode: forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(2rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.item-content-wrapper::before {
+    content: "";
+    position: absolute;
+    border-left: 1px solid var(--primary-color);
+    top: 0;
+    height: 102%;
+    left: 2rem;
+}
+
+.item-content  {
+    margin-top: 1.5rem;
+}
+
+.item-list {
+    padding-left: 3rem;
+}
+
+.item-list-special {
+    padding-left: 3rem;
+}
+
+.item-link {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+@media screen and (max-width: 960px) {
+    .wrapper {
+        padding: 2rem;
+    }
+
+    .title {
+        text-align: center;
+    }
+
+    .item-btn {
+        font-size: 1.4rem;
+        line-height: 2.4rem;
+    }
+
+    .item-content-wrapper {
+        padding: 1rem 1rem 1rem 4rem;
+        text-align: justify;
+        font-size: 1.4rem;
+    }
+
+    .content-item-icon {
+        width: 10%;
+    }
+
+    .content-item-title {
+        width: 80%;
+    }
+
+    .dropdown-icon {
+        margin-left: 0;
+        width: 10%;
+    }
+}
